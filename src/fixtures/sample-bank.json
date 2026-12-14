@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "bankId": "demo-sample-01",
+  "title": "بنك تجريبي (أسئلة خيالية للتجربة فقط)",
+  "createdAt": "2026-12-14",
+  "lectures": [
+    {
+      "id": "DEMO-L01",
+      "title": "(تجريبي) جغرافيا كوكب سَراب الخيالي",
+      "order": 1
+    },
+    {
+      "id": "DEMO-L02",
+      "title": "(تجريبي) تاريخ مدينة قمرية الخيالية",
+      "order": 2
+    },
+    {
+      "id": "DEMO-L03",
+      "title": "(تجريبي) قواعد لغة البلّور الخيالية",
+      "order": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": "DEMO-L01-Q001",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "كوكب سراب الخيالي له قمران.",
+      "answer": true,
+      "explanation": "في القصة التجريبية، لسراب قمران: نور وظل."
+    },
+    {
+      "id": "DEMO-L01-Q002",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "لون سماء سراب في القصة التجريبية:",
+      "options": [
+        {
+          "id": "a",
+          "text": "زرقاء"
+        },
+        {
+          "id": "b",
+          "text": "بنفسجية"
+        },
+        {
+          "id": "c",
+          "text": "خضراء"
+        },
+        {
+          "id": "d",
+          "text": "حمراء"
+        }
+      ],
+      "answer": "b",
+      "explanation": "السماء بنفسجية بسبب غبار الكريستال."
+    },
+    {
+      "id": "DEMO-L01-Q003",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "أكبر بحر في سراب هو بحر الملح الذهبي.",
+      "answer": true,
+      "explanation": "بحر الملح الذهبي هو الأكبر في الخريطة التجريبية."
+    },
+    {
+      "id": "DEMO-L01-Q004",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "عاصمة سراب الخيالية هي:",
+      "options": [
+        {
+          "id": "a",
+          "text": "الفنار"
+        },
+        {
+          "id": "b",
+          "text": "الرمال"
+        },
+        {
+          "id": "c",
+          "text": "الضباب"
+        }
+      ],
+      "answer": "a",
+      "explanation": "العاصمة التجريبية هي مدينة الفنار."
+    },
+    {
+      "id": "DEMO-L01-Q005",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "اليوم في سراب أطول من يوم الأرض.",
+      "answer": true,
+      "explanation": "اليوم التجريبي في سراب 31 ساعة."
+    },
+    {
+      "id": "DEMO-L01-Q006",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "عدد قارات سراب في القصة:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ثلاث"
+        },
+        {
+          "id": "b",
+          "text": "أربع"
+        },
+        {
+          "id": "c",
+          "text": "خمس"
+        },
+        {
+          "id": "d",
+          "text": "ست"
+        }
+      ],
+      "answer": "c",
+      "explanation": "في الخريطة التجريبية خمس قارات."
+    },
+    {
+      "id": "DEMO-L01-Q007",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "جبال سراب الكبرى تقع في الجنوب.",
+      "answer": false,
+      "explanation": "الجبال التجريبية الكبرى في الشمال."
+    },
+    {
+      "id": "DEMO-L01-Q008",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "النهر الذي يقسم القارة الوسطى اسمه:",
+      "options": [
+        {
+          "id": "a",
+          "text": "نهر الندى"
+        },
+        {
+          "id": "b",
+          "text": "نهر الريح"
+        },
+        {
+          "id": "c",
+          "text": "نهر الصدى"
+        },
+        {
+          "id": "d",
+          "text": "نهر الفضة"
+        }
+      ],
+      "answer": "d",
+      "explanation": "نهر الفضة هو الذي يقسم القارة الوسطى."
+    },
+    {
+      "id": "DEMO-L01-Q009",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "hard",
+      "question": "المد في بحار سراب يحدث مرة واحدة في اليوم.",
+      "answer": false,
+      "explanation": "بسبب القمرين يحدث المد التجريبي أربع مرات."
+    },
+    {
+      "id": "DEMO-L01-Q010",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "سبب لون السماء البنفسجي في سراب:",
+      "options": [
+        {
+          "id": "a",
+          "text": "غبار الكريستال"
+        },
+        {
+          "id": "b",
+          "text": "قرب الشمس"
+        },
+        {
+          "id": "c",
+          "text": "كثرة الغيوم"
+        },
+        {
+          "id": "d",
+          "text": "انعكاس البحر"
+        }
+      ],
+      "answer": "a",
+      "explanation": "غبار الكريستال يشتت الضوء في القصة."
+    },
+    {
+      "id": "DEMO-L01-Q011",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "hard",
+      "question": "صحراء الصمت أكبر من بحر الملح الذهبي مساحةً.",
+      "answer": false,
+      "explanation": "البحر هو الأكبر مساحةً في الخريطة التجريبية."
+    },
+    {
+      "id": "DEMO-L01-Q012",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "أي القمرين أقرب إلى سراب؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "نور"
+        },
+        {
+          "id": "b",
+          "text": "ظل"
+        },
+        {
+          "id": "c",
+          "text": "متساويان"
+        }
+      ],
+      "answer": "b",
+      "explanation": "القمر ظل أقرب، ونور أبعد وأكبر."
+    },
+    {
+      "id": "DEMO-L01-Q013",
+      "lectureId": "DEMO-L01",
+      "type": "tf",
+      "difficulty": "very_hard",
+      "question": "لو اختفى القمر ظل لصار المد التجريبي مرتين يومياً.",
+      "answer": true,
+      "explanation": "يبقى القمر نور وحده فيسبب مدّين يومياً."
+    },
+    {
+      "id": "DEMO-L01-Q014",
+      "lectureId": "DEMO-L01",
+      "type": "mcq",
+      "difficulty": "very_hard",
+      "question": "المدينة التي تقع على خط الاستواء ونهر الفضة معاً:",
+      "options": [
+        {
+          "id": "a",
+          "text": "الفنار"
+        },
+        {
+          "id": "b",
+          "text": "الرمال"
+        },
+        {
+          "id": "c",
+          "text": "المرايا"
+        },
+        {
+          "id": "d",
+          "text": "الصدى"
+        },
+        {
+          "id": "e",
+          "text": "الضباب"
+        }
+      ],
+      "answer": "c",
+      "explanation": "مدينة المرايا هي الوحيدة على الخطين."
+    },
+    {
+      "id": "DEMO-L02-Q001",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "مؤسس مدينة قمرية الخيالية اسمه الحكيم يمان.",
+      "answer": true,
+      "explanation": "في القصة التجريبية أسسها الحكيم يمان."
+    },
+    {
+      "id": "DEMO-L02-Q002",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "كانت قمرية في البداية:",
+      "options": [
+        {
+          "id": "a",
+          "text": "قلعة"
+        },
+        {
+          "id": "b",
+          "text": "قرية صيادين"
+        },
+        {
+          "id": "c",
+          "text": "سوق كبير"
+        },
+        {
+          "id": "d",
+          "text": "ميناء حربي"
+        }
+      ],
+      "answer": "b",
+      "explanation": "بدأت قرية صيادين في القصة."
+    },
+    {
+      "id": "DEMO-L02-Q003",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "سور قمرية مبني من الخشب.",
+      "answer": false,
+      "explanation": "السور التجريبي مبني من الحجر الأبيض."
+    },
+    {
+      "id": "DEMO-L02-Q004",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "رمز مدينة قمرية:",
+      "options": [
+        {
+          "id": "a",
+          "text": "النجمة"
+        },
+        {
+          "id": "b",
+          "text": "السفينة"
+        },
+        {
+          "id": "c",
+          "text": "الهلال الفضي"
+        },
+        {
+          "id": "d",
+          "text": "الشمس"
+        }
+      ],
+      "answer": "c",
+      "explanation": "الهلال الفضي هو الرمز التجريبي."
+    },
+    {
+      "id": "DEMO-L02-Q005",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "المكتبة الكبرى بُنيت قبل السور.",
+      "answer": false,
+      "explanation": "السور أولاً ثم المكتبة في التسلسل التجريبي."
+    },
+    {
+      "id": "DEMO-L02-Q006",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "عدد أبواب سور قمرية:",
+      "options": [
+        {
+          "id": "a",
+          "text": "سبعة"
+        },
+        {
+          "id": "b",
+          "text": "خمسة"
+        },
+        {
+          "id": "c",
+          "text": "تسعة"
+        },
+        {
+          "id": "d",
+          "text": "ثلاثة"
+        }
+      ],
+      "answer": "a",
+      "explanation": "للسور سبعة أبواب في القصة."
+    },
+    {
+      "id": "DEMO-L02-Q007",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "اشتهرت قمرية بصناعة الزجاج الملون.",
+      "answer": true,
+      "explanation": "الزجاج الملون أشهر صناعاتها التجريبية."
+    },
+    {
+      "id": "DEMO-L02-Q008",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "الحاكم الذي بنى المكتبة الكبرى:",
+      "options": [
+        {
+          "id": "a",
+          "text": "يمان"
+        },
+        {
+          "id": "b",
+          "text": "نوفل"
+        },
+        {
+          "id": "c",
+          "text": "راشد"
+        },
+        {
+          "id": "d",
+          "text": "سلمى"
+        }
+      ],
+      "answer": "d",
+      "explanation": "بنتها الملكة سلمى في القصة."
+    },
+    {
+      "id": "DEMO-L02-Q009",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "hard",
+      "question": "معاهدة الفنار أنهت حرباً دامت عشر سنين.",
+      "answer": false,
+      "explanation": "الحرب التجريبية دامت سبع سنين."
+    },
+    {
+      "id": "DEMO-L02-Q010",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "ترتيب البناء الصحيح في قمرية:",
+      "options": [
+        {
+          "id": "a",
+          "text": "السور، الميناء، المكتبة"
+        },
+        {
+          "id": "b",
+          "text": "الميناء، السور، المكتبة"
+        },
+        {
+          "id": "c",
+          "text": "المكتبة، السور، الميناء"
+        },
+        {
+          "id": "d",
+          "text": "الميناء، المكتبة، السور"
+        }
+      ],
+      "answer": "b",
+      "explanation": "الميناء ثم السور ثم المكتبة."
+    },
+    {
+      "id": "DEMO-L02-Q011",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "hard",
+      "question": "الملكة سلمى حفيدة الحكيم يمان.",
+      "answer": true,
+      "explanation": "في شجرة العائلة التجريبية هي حفيدته."
+    },
+    {
+      "id": "DEMO-L02-Q012",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "سبب انتقال السوق إلى خارج السور:",
+      "options": [
+        {
+          "id": "a",
+          "text": "حريق"
+        },
+        {
+          "id": "b",
+          "text": "فيضان"
+        },
+        {
+          "id": "c",
+          "text": "الازدحام"
+        },
+        {
+          "id": "d",
+          "text": "أمر ملكي"
+        }
+      ],
+      "answer": "c",
+      "explanation": "ازدحام الطرق داخل السور في القصة."
+    },
+    {
+      "id": "DEMO-L02-Q013",
+      "lectureId": "DEMO-L02",
+      "type": "tf",
+      "difficulty": "very_hard",
+      "question": "كل أبواب السور تفتح على البحر.",
+      "answer": false,
+      "explanation": "بابان فقط يطلان على البحر في القصة."
+    },
+    {
+      "id": "DEMO-L02-Q014",
+      "lectureId": "DEMO-L02",
+      "type": "mcq",
+      "difficulty": "very_hard",
+      "question": "الحدث الذي جاء مباشرة بعد معاهدة الفنار:",
+      "options": [
+        {
+          "id": "a",
+          "text": "افتتاح الميناء الجديد"
+        },
+        {
+          "id": "b",
+          "text": "بناء المكتبة"
+        },
+        {
+          "id": "c",
+          "text": "تأسيس المدينة"
+        },
+        {
+          "id": "d",
+          "text": "نقل السوق"
+        }
+      ],
+      "answer": "a",
+      "explanation": "افتتاح الميناء الجديد جاء بعدها مباشرة."
+    },
+    {
+      "id": "DEMO-L03-Q001",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "لغة البلّور الخيالية تُكتب من اليمين إلى اليسار.",
+      "answer": true,
+      "explanation": "في القواعد التجريبية تُكتب من اليمين."
+    },
+    {
+      "id": "DEMO-L03-Q002",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "عدد حروف لغة البلّور:",
+      "options": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فيها 22 حرفاً في القصة."
+    },
+    {
+      "id": "DEMO-L03-Q003",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "كلمة \"سُو\" في لغة البلّور تعني ماء.",
+      "answer": true,
+      "explanation": "سُو = ماء في المعجم التجريبي."
+    },
+    {
+      "id": "DEMO-L03-Q004",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "الجمع في لغة البلّور يكون بإضافة:",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"ات\" في الأول"
+        },
+        {
+          "id": "b",
+          "text": "\"ين\" في الآخر"
+        },
+        {
+          "id": "c",
+          "text": "تكرار الكلمة"
+        },
+        {
+          "id": "d",
+          "text": "لا يوجد جمع"
+        }
+      ],
+      "answer": "b",
+      "explanation": "يُضاف المقطع \"ين\" في آخر الكلمة."
+    },
+    {
+      "id": "DEMO-L03-Q005",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "الفعل في لغة البلّور يأتي قبل الفاعل دائماً.",
+      "answer": false,
+      "explanation": "الفاعل يأتي أولاً في القواعد التجريبية."
+    },
+    {
+      "id": "DEMO-L03-Q006",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "جمع \"سُو\" في لغة البلّور:",
+      "options": [
+        {
+          "id": "a",
+          "text": "سُوسُو"
+        },
+        {
+          "id": "b",
+          "text": "سُوات"
+        },
+        {
+          "id": "c",
+          "text": "سُوين"
+        },
+        {
+          "id": "d",
+          "text": "أسوا"
+        }
+      ],
+      "answer": "c",
+      "explanation": "سُو + ين = سُوين."
+    },
+    {
+      "id": "DEMO-L03-Q007",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "في لغة البلّور ثلاثة أزمنة للفعل.",
+      "answer": true,
+      "explanation": "ماضٍ وحاضر ومستقبل في القواعد التجريبية."
+    },
+    {
+      "id": "DEMO-L03-Q008",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "علامة النفي في لغة البلّور:",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"ما-\" بعد الفعل"
+        },
+        {
+          "id": "b",
+          "text": "\"نو\" في الآخر"
+        },
+        {
+          "id": "c",
+          "text": "تكرار الفعل"
+        },
+        {
+          "id": "d",
+          "text": "\"لا-\" قبل الفعل"
+        }
+      ],
+      "answer": "d",
+      "explanation": "المقطع \"لا-\" قبل الفعل."
+    },
+    {
+      "id": "DEMO-L03-Q009",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "hard",
+      "question": "الصفة في لغة البلّور تسبق الموصوف.",
+      "answer": false,
+      "explanation": "الموصوف أولاً ثم الصفة في القواعد التجريبية."
+    },
+    {
+      "id": "DEMO-L03-Q010",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "معنى \"لا-رِي سُوين\" في المعجم التجريبي:",
+      "options": [
+        {
+          "id": "a",
+          "text": "لم يشرب المياه"
+        },
+        {
+          "id": "b",
+          "text": "شرب الماء"
+        },
+        {
+          "id": "c",
+          "text": "المياه كثيرة"
+        },
+        {
+          "id": "d",
+          "text": "لا ماء هنا"
+        }
+      ],
+      "answer": "a",
+      "explanation": "لا- نفي، ري = شرب، سوين = مياه."
+    },
+    {
+      "id": "DEMO-L03-Q011",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "hard",
+      "question": "المستقبل في لغة البلّور يُصاغ بتكرار آخر مقطع.",
+      "answer": true,
+      "explanation": "هذه قاعدة المستقبل في القواعد التجريبية."
+    },
+    {
+      "id": "DEMO-L03-Q012",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "أي جملة صحيحة الترتيب في لغة البلّور؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "فعل - فاعل - مفعول"
+        },
+        {
+          "id": "b",
+          "text": "فاعل - فعل - مفعول"
+        },
+        {
+          "id": "c",
+          "text": "مفعول - فعل - فاعل"
+        }
+      ],
+      "answer": "b",
+      "explanation": "الترتيب: فاعل ثم فعل ثم مفعول."
+    },
+    {
+      "id": "DEMO-L03-Q013",
+      "lectureId": "DEMO-L03",
+      "type": "tf",
+      "difficulty": "very_hard",
+      "question": "يمكن الجمع بين النفي والمستقبل في فعل واحد.",
+      "answer": true,
+      "explanation": "مثال تجريبي: لا-ريري = لن يشرب."
+    },
+    {
+      "id": "DEMO-L03-Q014",
+      "lectureId": "DEMO-L03",
+      "type": "mcq",
+      "difficulty": "very_hard",
+      "question": "صيغة \"لن يشرب المياه\" في لغة البلّور:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ري سُوين"
+        },
+        {
+          "id": "b",
+          "text": "لا-ري سُو"
+        },
+        {
+          "id": "c",
+          "text": "لا-ريري سُوين"
+        },
+        {
+          "id": "d",
+          "text": "ريري لا-سُوين"
+        }
+      ],
+      "answer": "c",
+      "explanation": "لا- + ريري (مستقبل) + سوين (جمع)."
+    }
+  ]
+}
