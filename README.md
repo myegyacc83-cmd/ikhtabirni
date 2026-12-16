@@ -97,6 +97,15 @@ See [src/quiz/buildQuiz.ts](src/quiz/buildQuiz.ts):
 
 A wrong answer puts a question in review. `REVIEW_STREAK_TO_CLEAR` (2) correct answers in a row take it out. A wrong answer while in review resets the streak.
 
+## Quiz screen checklist
+
+- [ ] The lecture title shows above the question text as soon as the question appears.
+- [ ] The difficulty is hidden until the answer is confirmed.
+- [ ] After confirming: the difficulty, the right answer and the explanation show.
+- [ ] Reloading in the middle of a quiz resumes at the same question.
+
+The first two, and the difficulty label after answering, are covered by `src/components/QuestionMeta.test.tsx`.
+
 ## Project layout
 
 ```

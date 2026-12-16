@@ -37,7 +37,7 @@ Questions are **not** generated inside the app and the app calls **no AI or exte
 
 3. **جلسة الاختبار (Quiz session)**
    - One question per screen, progress bar «سؤال 7 من 20».
-   - The difficulty and lecture are **hidden** during the question (like the real exam) and shown after answering.
+   - The lecture title is shown above the question text from the start. The difficulty is **hidden** during the question (like the real exam) and shown after answering.
    - Pick an answer, then «تأكيد». After confirming: mark correct/incorrect in color, show the correct answer and the short explanation, then «التالي».
    - MCQ option order is shuffled every time. True/false always shows «صح» then «خطأ».
    - «إنهاء» with a confirm dialog; answered questions still count.
@@ -231,7 +231,7 @@ Optional later step (do **not** build now): a Supabase sync adapter behind the s
 - [ ] Importing the sample bank works; importing it a second time adds 0 and skips all as duplicates.
 - [ ] An invalid file (for example an MCQ whose `answer` is not an option id) is rejected with a clear Arabic message naming the exact question, and nothing is saved.
 - [ ] A 20-question quiz from all lectures has exactly 6 easy, 6 medium, 6 hard, 2 very hard when the bank has enough of each, mixed across lectures in random order, with no repeats.
-- [ ] Difficulty and lecture are hidden until the answer is confirmed; then the right answer and explanation show.
+- [ ] The lecture title shows above the question from the start; the difficulty is hidden until the answer is confirmed, then it shows with the right answer and explanation.
 - [ ] A wrong answer puts the question in review; two correct answers in a row take it out; «راجع أخطائي» only shows review questions.
 - [ ] Stats show accuracy per lecture and per difficulty, sortable by weakest lecture.
 - [ ] Setting an exam date shows the countdown on Home; clearing it hides the card.

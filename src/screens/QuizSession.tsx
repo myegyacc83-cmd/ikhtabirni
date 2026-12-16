@@ -4,8 +4,8 @@ import { storage, type Lecture, type Question, type Session } from '../storage';
 import { useAsync } from '../lib/useAsync';
 import { answerText } from '../lib/format';
 import { isCorrect } from '../quiz/buildQuiz';
-import { DIFFICULTY_LABELS } from '../schema/bank';
 import { EmptyState, ErrorState, Loading } from '../components/States';
+import { QuestionMeta } from '../components/QuestionMeta';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { CheckIcon, CrossIcon } from '../components/Icons';
 
@@ -143,12 +143,11 @@ function SessionRunner({ initial, questions, lectures }: { initial: Session; que
       )}
 
       <article className="question-card">
-        {answered && (
-          <div className="meta">
-            <span className={`tag tag-${q.difficulty}`}>{DIFFICULTY_LABELS[q.difficulty]}</span>
-            <span className="tag">{lectures.get(q.lectureId)?.title ?? q.lectureId}</span>
-          </div>
-        )}
+        <QuestionMeta
+          lectureTitle={lectures.get(q.lectureId)?.title ?? q.lectureId}
+          difficulty={q.difficulty}
+          answered={!!answered}
+        />
         <p className="question-text">{q.question}</p>
 
         <div className="options" role="radiogroup" aria-label="الخيارات">
